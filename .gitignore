@@ -1,0 +1,14 @@
+# Private editorial materials stay outside this repository.
+work/
+outputs/
+private/
+.env
+.env.*
+*.docx
+*.doc
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.zip
+__pycache__/

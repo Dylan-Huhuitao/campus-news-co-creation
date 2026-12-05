@@ -1,0 +1,4 @@
+interface:
+  display_name: "校园新闻与推文全流程共创"
+  short_description: "从选题、采访到新闻稿与推文成稿、改稿及标题定稿的采编共创"
+  default_prompt: "请使用 $campus-news-co-creation，根据我的素材和当前进度，共创校园新闻或推文，推进到正文与标题定稿。"
